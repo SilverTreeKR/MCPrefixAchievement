@@ -50,7 +50,7 @@ public class PrefixCommand extends BukkitCommand {
         }
 
         PrefixConfigManager prefixConfigManager = MCPrefixAchievement.getInstance().getPrefixConfigManager();
-        switch (args[0]) {
+        switch (args[0].toLowerCase(Locale.ROOT)) {
             case "목록", "list" -> {
                 SortedMap<Integer, Prefix> prefixMap = prefixConfigManager.getPrefixMap();
                 if (args.length == 1) {
@@ -194,17 +194,18 @@ public class PrefixCommand extends BukkitCommand {
     @Override
     public @NotNull List<String> tabComplete(@NotNull CommandSender sender, @NotNull String alias, @NotNull String @NotNull [] args) {
         if (args.length == 1) {
+            String input = args[0].toLowerCase(Locale.ROOT);
             List<String> completions = new ArrayList<>();
-            if ("목록".startsWith(args[0])) {
+            if ("목록".startsWith(input)) {
                 completions.add("목록");
             }
-            if ("list".startsWith(args[0])) {
+            if ("list".startsWith(input)) {
                 completions.add("list");
             }
-            if ("지급".startsWith(args[0]) && sender.isOp()) {
+            if ("지급".startsWith(input) && sender.isOp()) {
                 completions.add("지급");
             }
-            if ("give".startsWith(args[0]) && sender.isOp()) {
+            if ("give".startsWith(input) && sender.isOp()) {
                 completions.add("give");
             }
             return completions;
