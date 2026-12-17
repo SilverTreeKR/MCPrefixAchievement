@@ -65,7 +65,7 @@ public class BlockBreakEventListener extends AbstractPrefixListener { ;
         // 삽질의 악마
         if (count >= SHOVEL_DEVIL_REQUIRED_VALUE && !prefixManager.hasPrefix(uuid, PrefixName.SHOVEL_DEVIL)) {
             PrefixGranter.grantPrefix(player, PrefixName.SHOVEL_DEVIL);
-            PrefixGranter.grantPrefix(player, PrefixName.SHOVEL_DEVIL);
+            PrefixGranter.broadcastPrefix(player, PrefixName.SHOVEL_DEVIL);
         }
     }
 
