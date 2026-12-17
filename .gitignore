@@ -121,3 +121,5 @@ runs/
 # AI Agent Handoff (do not commit sensitive task context)
 .agents/handoff/
 checkpoint_latest.md
+
+qa/
