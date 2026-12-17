@@ -19,7 +19,7 @@ import java.util.List;
 public class ShovelDevilCommand extends BukkitCommand {
     public ShovelDevilCommand(@NotNull JavaPlugin plugin) {
         super("삽질의악마");
-        setAliases(List.of("tkqwlfdmlakrak"));
+        setAliases(List.of("tkqwlfdmldkrak"));
         plugin.getServer().getCommandMap().register("mcprefixachievement", this);
     }
 
