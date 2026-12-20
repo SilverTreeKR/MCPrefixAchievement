@@ -33,5 +33,17 @@ public enum PrefixStat {
 
     // 낚시 관련
     CAUGHT_ANY_FISH,
+
+    // 늑대 길들이기 관련
+    TAME_ALL_WOLVES,
+    TAME_ASHEN_WOLF,
+    TAME_BLACK_WOLF,
+    TAME_CHESTNUT_WOLF,
+    TAME_PALE_WOLF,
+    TAME_RUSTY_WOLF,
+    TAME_SNOWY_WOLF,
+    TAME_SPOTTED_WOLF,
+    TAME_STRIPED_WOLF,
+    TAME_WOODS_WOLF,
     ;
 }

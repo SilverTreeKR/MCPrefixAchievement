@@ -34,6 +34,7 @@ public enum PrefixName {
     FISHERMAN(27),
     PRO_FISHERMAN(28),
     FRIEND_OF_SEA(29),
+    OWNER_OF_WOLF(30),
     ;
 
     private final int index;

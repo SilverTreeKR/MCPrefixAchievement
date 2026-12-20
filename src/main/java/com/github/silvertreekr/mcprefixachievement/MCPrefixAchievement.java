@@ -103,6 +103,7 @@ public final class MCPrefixAchievement extends JavaPlugin {
         new PlayerJoinEventListener(this);
         new PlayerQuitEventListener(this);
         new PlayerFishEventListener(this);
+        new PlayerTameEventListener(this);
     }
 
     @Override
