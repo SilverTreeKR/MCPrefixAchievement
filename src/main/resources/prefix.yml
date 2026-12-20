@@ -44,19 +44,19 @@
     display-name: "<#3E2723><bold>【<gradient:#FFE082:#FFF9C4:#FFE082>건축가</gradient>】</bold></#3E2723>"
     required-stat: "PLACE_BLOCK"
     required-stat-value: 5000
-    description: "아무 블럭 5000개 설치"
+    description: "아무 블럭 5,000개 설치"
     reward: "비계 64개"
 9:
     display-name: "<#1A1C1E><bold>【<gradient:#D7C49E:#F4EBE1:#D7C49E>전문 노가다꾼</gradient>】</bold></#1A1C1E>"
     required-stat: "BREAK_BLOCK"
     required-stat-value: 10000
-    description: "아무 블럭 10000개 파괴"
+    description: "아무 블럭 10,000개 파괴"
     reward: "다이아몬드 삽(내구성 3)"
 10:
     display-name: "<#005A9C><bold>【<gradient:#FFD700:#FFFFE0:#FFD700>내가 바로 가우디</gradient>】</bold></#005A9C>"
     required-stat: "PLACE_BLOCK"
     required-stat-value: 50000
-    description: "아무 블럭 50000개 설치"
+    description: "아무 블럭 50,000개 설치"
     reward: "스펀지 5개"
 11:
     display-name: "<#4A004A><bold>【<gradient:#FFB6C1:#FFE4E1:#FFB6C1>용의 콧물 도둑</gradient>】</bold></#4A004A>"
@@ -110,31 +110,31 @@
     display-name: "<#0F172A><bold>【<gradient:#BFF0D4:#FFFFFF:#BFF0D4>건물주</gradient>】</bold></#0F172A>"
     required-stat: "PLACE_BLOCK"
     required-stat-value: 10000
-    description: "아무 블럭 10000개 설치"
+    description: "아무 블럭 10,000개 설치"
     reward: "땅 문서"
 20:
     display-name: "<#052014><bold>【<gradient:#BFF0D4:#FFFFFF:#BFF0D4>블록 마스터</gradient>】</bold></#052014>"
     required-stat: "PLACE_BLOCK"
     required-stat-value: 100000
-    description: "아무 블럭 100000개 설치"
+    description: "아무 블럭 100,000개 설치"
     reward: "신속 명령어(쿨타임 없음, 지속시간 무한)"
 21:
     display-name: "<#2B1810><bold>【<gradient:#E6D5C3:#F5EBE6:#E6D5C3>노가다 반장</gradient>】</bold></#2B1810>"
     required-stat: "BREAK_BLOCK"
     required-stat-value: 20000
-    description: "아무 블럭 20000개 파괴"
+    description: "아무 블럭 20,000개 파괴"
     reward: "녹슨 안전모"
 22:
     display-name: "<#2B1810><bold>【<gradient:#D2B48C:#F5F5DC:#D2B48C>인간 디그다</gradient>】</bold></#2B1810>"
     required-stat: "BREAK_BLOCK"
     required-stat-value: 50000
-    description: "아무 블럭 50000개 파괴"
+    description: "아무 블럭 50,000개 파괴"
     reward: "야간투시 명령어(쿨타임 12시간, 지속시간 2시간)"
 23:
     display-name: "<#3A0007><bold>【<gradient:#FF3366:#FFE5EC:#FF3366>삽질의 악마</gradient>】</bold></#3A0007>"
     required-stat: "BREAK_BLOCK"
     required-stat-value: 100000
-    description: "아무 블럭 100000개 파괴"
+    description: "아무 블럭 100,000개 파괴"
     reward: "성급함 명령어(쿨타임 없음, 지속시간 무한)"
 24:
     display-name: "<#004466><bold>【<gradient:#80EEFF:#FFFFFF:#80EEFF>여름이었다</gradient>】</bold></#004466>"
