@@ -142,3 +142,9 @@
     required-stat-value: 0
     description: "민중이여, 구시대의 붕괴를 목도하라."
     reward: "어쩌다서버 시즌 2"
+25:
+    display-name: "<gold><bold>【<gradient:#F9D423:#FFB347>풍년의 손</gradient>】</bold></gold>"
+    required-stat: "BREAK_ANY_CROP"
+    required-stat-value: 10000
+    description: "농작물(밀, 감자, 당근, 호박, 수박) 10,000개 수확"
+    reward: "철 괭이(행운 3)"

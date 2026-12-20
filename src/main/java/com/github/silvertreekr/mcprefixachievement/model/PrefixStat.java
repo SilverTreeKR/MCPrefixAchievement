@@ -8,6 +8,7 @@ public enum PrefixStat {
     // 블럭 파괴 관련
     BREAK_BLOCK,
     BREAK_DIAMOND_ORE,
+    BREAK_ANY_CROP,
 
     // 블럭 설치 관련
     PLACE_BLOCK,

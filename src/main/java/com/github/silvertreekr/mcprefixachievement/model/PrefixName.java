@@ -29,6 +29,7 @@ public enum PrefixName {
     HUMAN_DIGDA(22),
     SHOVEL_DEVIL(23),
     RESISTANCE(24),
+    HAND_OF_ABUNDANCE(25),
     ;
 
     private final int index;

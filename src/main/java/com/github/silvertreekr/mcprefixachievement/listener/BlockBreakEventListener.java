@@ -7,15 +7,29 @@ import com.github.silvertreekr.mcprefixachievement.model.PrefixName;
 import com.github.silvertreekr.mcprefixachievement.model.PrefixStat;
 import com.github.silvertreekr.mcprefixachievement.util.PrefixGranter;
 import org.bukkit.Material;
+import org.bukkit.block.Block;
+import org.bukkit.block.data.Ageable;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.block.BlockBreakEvent;
 import org.bukkit.potion.PotionEffect;
 import org.bukkit.potion.PotionEffectType;
 
+import java.util.EnumSet;
+import java.util.Set;
 import java.util.UUID;
 
 public class BlockBreakEventListener extends AbstractPrefixListener { ;
+    private static final Set<Material> HARVEST_CROPS = EnumSet.of(
+            Material.WHEAT,
+            Material.POTATOES,
+            Material.CARROTS
+    );
+    private static final Set<Material> HARVEST_BLOCKS = EnumSet.of(
+            Material.MELON,
+            Material.PUMPKIN
+    );
+
     private final int PRO_WORKER_REQUIRED_VALUE = plugin.getPrefixConfigManager()
             .getPrefixById(PrefixName.PRO_WORKER)
             .getRequiredStatValue();
@@ -30,6 +44,9 @@ public class BlockBreakEventListener extends AbstractPrefixListener { ;
             .getRequiredStatValue();
     private final int JEWELLERY_COLLECTOR_REQUIRED_VALUE = plugin.getPrefixConfigManager()
             .getPrefixById(PrefixName.JEWELLERY_COLLECTOR)
+            .getRequiredStatValue();
+    private final int HAND_OF_ABUNDANCE_REQUIRED_VALUE = plugin.getPrefixConfigManager()
+            .getPrefixById(PrefixName.HAND_OF_ABUNDANCE)
             .getRequiredStatValue();
 
 
@@ -88,5 +105,38 @@ public class BlockBreakEventListener extends AbstractPrefixListener { ;
 
     private boolean isDiamondOre(Material material) {
         return material == Material.DIAMOND_ORE || material == Material.DEEPSLATE_DIAMOND_ORE;
+    }
+
+    @EventHandler
+    public void onPlayerHarvestAnyCrop(BlockBreakEvent event) {
+        Player player = event.getPlayer();
+        UUID uuid = player.getUniqueId();
+        Block block = event.getBlock();
+
+        if (!isRipeCrop(block)) {
+            return;
+        }
+
+        int count = increaseStatValue(uuid, PrefixStat.BREAK_ANY_CROP);
+
+        if (count == HAND_OF_ABUNDANCE_REQUIRED_VALUE) {
+            player.give(Reward.HAND_OF_ABUNDANCE_REWARD.create(1));
+            PrefixGranter.grantPrefix(player, PrefixName.HAND_OF_ABUNDANCE);
+        }
+
+    }
+
+    private boolean isRipeCrop(Block block) {
+        if (HARVEST_BLOCKS.contains(block.getType())) {
+            return true;
+        }
+        if (block.getBlockData() instanceof Ageable age) {
+            if (!HARVEST_CROPS.contains(block.getType())) {
+                return false;
+            }
+            // MaximunAge가 아니면 false 반환
+            return age.getAge()  == age.getMaximumAge();
+        }
+        return false;
     }
 }
