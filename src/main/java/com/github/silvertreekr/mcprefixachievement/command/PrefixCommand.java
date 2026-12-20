@@ -66,6 +66,14 @@ public class PrefixCommand extends BukkitCommand {
                 if (args.length == 2) {
                     try {
                         int page = Integer.parseInt(args[1]);
+                        if (page < 1) {
+                            sender.sendRichMessage("<bold>【 칭호 】 <reset><red>올바르지 않은 페이지 번호입니다.");
+                            if (!(sender instanceof Player player)) {
+                                return false;
+                            }
+                            player.playSound(player.getLocation(), Sound.BLOCK_ANVIL_LAND, 1.0f, 1.0f);
+                            return false;
+                        }
                         int pageSize = 10;
                         int skip = (page - 1) * pageSize;
                         if (skip >= prefixMap.size()) {
@@ -97,6 +105,15 @@ public class PrefixCommand extends BukkitCommand {
                 }
             }
             case "지급", "give" -> {
+                if (!sender.isOp()) {
+                    sender.sendRichMessage("<bold>【 칭호 】 <reset><red>이 명령어를 사용할 권한이 없습니다.");
+                    if (!(sender instanceof Player player)) {
+                        return false;
+                    }
+                    player.playSound(player.getLocation(), Sound.BLOCK_ANVIL_LAND, 1.0f, 1.0f);
+                    return false;
+                }
+
                 if (args.length < 3) {
                     sender.sendRichMessage("<bold>【 칭호 】 <reset>사용법: /칭호 지급 [대상 플레이어] [칭호ID]");
                     if (!(sender instanceof Player player)) {
