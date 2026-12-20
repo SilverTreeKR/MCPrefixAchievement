@@ -22,8 +22,8 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
     implementation("com.mysql:mysql-connector-j:9.7.0")
-    compileOnly("com.github.SilverTreeKR:CustomItems:1.1.2")
-    // compileOnly files("libs/CustomItems-1.0.0.jar")
+    compileOnly("com.github.SilverTreeKR:CustomItems:1.1.5")
+//    compileOnly files("libs/CustomItems-1.1.5.jar")
 }
 
 tasks {
