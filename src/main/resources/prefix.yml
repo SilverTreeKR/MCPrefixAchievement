@@ -148,3 +148,27 @@
     required-stat-value: 10000
     description: "농작물(밀, 감자, 당근, 호박, 수박) 10,000개 수확"
     reward: "철 괭이(행운 3)"
+26:
+    display-name: "<aqua><bold>【<gradient:#89F7FE:#66A6FF>초보 낚시꾼</gradient>】</bold></aqua>"
+    required-stat: "CAUGHT_ANY_FISH"
+    required-stat-value: 1000
+    description: "어류(대구, 연어, 복어, 열대어) 1,000마리 낚기"
+    reward: "낚싯대(미끼 1)"
+27:
+    display-name: "<blue><bold>【<gradient:#36D1DC:#5B86E5>어부</gradient>】</bold></blue>"
+    required-stat: "CAUGHT_ANY_FISH"
+    required-stat-value: 10000
+    description: "어류(대구, 연어, 복어, 열대어) 10,000마리 낚기"
+    reward: "앵무조개 껍데기 32개"
+28:
+    display-name: "<dark_aqua><bold>【<gradient:#00E5FF:#2979FF:#7C4DFF>강태공</gradient>】</bold></dark_aqua>"
+    required-stat: "CAUGHT_ANY_FISH"
+    required-stat-value: 100000
+    description: "어류(대구, 연어, 복어, 열대어) 100,000마리 낚기"
+    reward: "앵무조개 껍데기 64개, 이름표 64개"
+29:
+    display-name: "<aqua><bold>【<gradient:#18FFFF:#00B8D4:#1565C0>바다의 친구</gradient>】</bold></aqua>"
+    required-stat: "CAUGHT_ANY_FISH"
+    required-stat-value: 500000
+    description: "어류(대구, 연어, 복어, 열대어) 500,000마리 낚기"
+    reward: "수중 호흡 명령어(쿨타임 없음, 지속시간 무한)"

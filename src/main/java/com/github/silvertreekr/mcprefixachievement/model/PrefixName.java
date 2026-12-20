@@ -30,6 +30,10 @@ public enum PrefixName {
     SHOVEL_DEVIL(23),
     RESISTANCE(24),
     HAND_OF_ABUNDANCE(25),
+    NEWBIE_FISHERMAN(26),
+    FISHERMAN(27),
+    PRO_FISHERMAN(28),
+    FRIEND_OF_SEA(29),
     ;
 
     private final int index;

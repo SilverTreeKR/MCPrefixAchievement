@@ -72,6 +72,7 @@ public final class MCPrefixAchievement extends JavaPlugin {
         new BlockMasterCommand(this);
         new HumanDigdaCommand(this);
         new ShovelDevilCommand(this);
+        new FriendOfSeaCommand(this);
 
         // Initialize the MySQL Database
         try {
@@ -101,6 +102,7 @@ public final class MCPrefixAchievement extends JavaPlugin {
         new PlayerGetDragonBreathEventListener(this);
         new PlayerJoinEventListener(this);
         new PlayerQuitEventListener(this);
+        new PlayerFishEventListener(this);
     }
 
     @Override

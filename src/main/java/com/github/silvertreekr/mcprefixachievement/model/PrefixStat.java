@@ -30,5 +30,8 @@ public enum PrefixStat {
     KILL_ENDER_DRAGON,
     KILL_WANDERING_TRADER,
     KILL_WARDEN,
+
+    // 낚시 관련
+    CAUGHT_ANY_FISH,
     ;
 }
