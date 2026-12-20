@@ -137,8 +137,8 @@
     description: "아무 블럭 100,000개 파괴"
     reward: "성급함 명령어(쿨타임 없음, 지속시간 무한)"
 24:
-    display-name: "<#004466><bold>【<gradient:#80EEFF:#FFFFFF:#80EEFF>여름이었다</gradient>】</bold></#004466>"
+    display-name: "<dark_red><bold>【<gradient:#FF3333:#B71C1C:#7828A0>반서버세력</gradient>】</bold></dark_red>"
     required-stat: "NONE"
     required-stat-value: 0
-    description: "2026년 07월 복작복작 정모를 기념하기 위한 칭호"
-    reward: "소중한 우리들의 추억"
+    description: "민중이여, 구시대의 붕괴를 목도하라."
+    reward: "어쩌다서버 시즌 2"
