@@ -1,6 +1,6 @@
 1:
     display-name: "<green><bold>【<gradient:#A8FF78:#FBF565>첫걸음</gradient>】</bold></green>"
-    required-stat: "FIRST_JOIN"
+    required-stat: "JOIN"
     required-stat-value: 1
     description: "서버에 첫 접속하기"
     reward: "빵 16개, 횃불 32개"

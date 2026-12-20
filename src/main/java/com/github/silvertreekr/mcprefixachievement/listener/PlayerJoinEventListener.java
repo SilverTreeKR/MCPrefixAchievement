@@ -42,7 +42,7 @@ public class PlayerJoinEventListener extends AbstractPrefixListener {
                     return; // 로드되는 사이 플레이어가 이미 퇴장했으면 아무것도 하지 않음
                 }
 
-                int count = increaseStatValue(uuid, PrefixStat.FIRST_JOIN);
+                int count = increaseStatValue(uuid, PrefixStat.JOIN);
 
                 // 첫걸음
                 if (count == FIRST_STEP_REQUIRED_VALUE) {

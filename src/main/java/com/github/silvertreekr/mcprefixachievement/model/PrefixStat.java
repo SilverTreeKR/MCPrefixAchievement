@@ -3,7 +3,7 @@ package com.github.silvertreekr.mcprefixachievement.model;
 public enum PrefixStat {
     NONE,
     // 접속 관련
-    FIRST_JOIN,
+    JOIN,
 
     // 블럭 파괴 관련
     BREAK_BLOCK,
